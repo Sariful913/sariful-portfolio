@@ -128,5 +128,16 @@
       "pdf_file": "/images/uploads/ai-product-ad-real-pack-guide.pdf",
       "description": "AI প্রোডাক্টের প্যাকেট বদলে ফেলে - তাই আসল প্যাকের ছবি তুলে, ব্যাকগ্রাউন্ড কেটে, AI দিয়ে শুধু দৃশ্য বানিয়ে প্যাক বসানোর ৫ ধাপের পদ্ধতি। ফ্রি টুলের তালিকা আর ডেলিভারির আগের চেকলিস্টসহ।"
     }
+  ,
+  {
+    "title": "Muse AI দিয়ে প্রথম অটোমেশন - বিগিনার গাইড",
+    "slug": "muse-ai-first-automation-guide",
+    "kind": "free",
+    "tag": "Free Download",
+    "price": "",
+    "link": "",
+    "pdf_file": "/images/uploads/muse-ai-first-automation-guide.pdf",
+    "description": "কোড ছাড়াই শুধু একটা মেসেজ লিখে Muse AI দিয়ে প্রথম অটোমেশন বানানোর ৬টি ধাপ। ৪ অংশের নির্দেশনা ফর্মুলা, কপি করে ব্যবহারের মতো রেডি নির্দেশনা আর সাধারণ ভুলের তালিকাসহ।"
+  }
   ]
 }
