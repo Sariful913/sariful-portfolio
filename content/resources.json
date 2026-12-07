@@ -187,6 +187,26 @@
       "link": "",
       "pdf_file": "/images/uploads/voice-script-template-guide.pdf",
       "description": "AI ভয়েস যেন রোবটের মতো না শোনায়, তার জন্য ছোট বাক্য, দাঁড়ি-কমা আর আবেগের নির্দেশসহ পূরণ করার মতো স্ক্রিপ্ট টেমপ্লেট, আগে-পরের উদাহরণসহ।"
-    }, { "title": "Muse AI দিয়ে স্টকের হিসাব রাখার এজেন্ট - ফ্রি গাইড", "slug": "muse-ai-stock-alert-agent-guide", "kind": "free", "tag": "Free Download", "price": "", "link": "", "pdf_file": "/images/uploads/muse-ai-stock-alert-agent-guide.pdf", "description": "দোকানের কোন প্রোডাক্ট কয়টা আছে, কোনটা শেষ হয়ে আসছে - Google Sheet-এ হিসাব রেখে কম পড়লেই WhatsApp-এ জানানোর Muse AI এজেন্ট বানানোর ধাপ আর কপি করে ব্যবহারের মতো রেডি নির্দেশনা।" }
+    },
+    {
+      "title": "Muse AI দিয়ে স্টকের হিসাব রাখার এজেন্ট - ফ্রি গাইড",
+      "slug": "muse-ai-stock-alert-agent-guide",
+      "kind": "free",
+      "tag": "Free Download",
+      "price": "",
+      "link": "",
+      "pdf_file": "/images/uploads/muse-ai-stock-alert-agent-guide.pdf",
+      "description": "দোকানের কোন প্রোডাক্ট কয়টা আছে, কোনটা শেষ হয়ে আসছে - Google Sheet-এ হিসাব রেখে কম পড়লেই WhatsApp-এ জানানোর Muse AI এজেন্ট বানানোর ধাপ আর কপি করে ব্যবহারের মতো রেডি নির্দেশনা।"
+    },
+    {
+      "title": "Muse AI দিয়ে প্রতিযোগীর দাম দেখার এজেন্ট - ফ্রি গাইড",
+      "slug": "muse-ai-competitor-price-agent-guide",
+      "kind": "free",
+      "tag": "Free Download",
+      "price": "",
+      "link": "",
+      "pdf_file": "/images/uploads/muse-ai-competitor-price-agent-guide.pdf",
+      "description": "প্রতিযোগী পেজ আর সাইটের দাম ও অফার প্রতি সপ্তাহে Google Sheet-এ তুলে শুক্রবার রাতে WhatsApp-এ দামের রিপোর্ট পাঠানোর Muse AI এজেন্ট বানানোর ধাপ আর কপি করে ব্যবহারের মতো রেডি নির্দেশনা।"
+    }
   ]
 }
