@@ -217,6 +217,16 @@
       "link": "",
       "pdf_file": "/images/uploads/muse-ai-sales-report-agent-guide.pdf",
       "description": "অর্ডারের শিট থেকে মোট বিক্রি, মোট অর্ডার আর বাকি টাকার হিসাব প্রতিদিন রাত ১০টায় WhatsApp-এ রিপোর্ট পাঠানোর Muse AI এজেন্ট বানানোর ধাপ আর কপি করে ব্যবহারের মতো রেডি নির্দেশনা।"
-    }
-  ]
+    },
+    {
+      "title": "ফ্রিতে প্রফেশনাল মোশন ভিডিও - Muse AI টুলস গাইড",
+      "slug": "muse-ai-video-tools-guide",
+      "kind": "free",
+      "tag": "Free Download",
+      "price": "",
+      "link": "",
+      "pdf_file": "/images/uploads/muse-ai-video-tools-guide.pdf",
+      "description": "FFmpeg, Remotion, HyperFrames, Three.js, Whisper, Kokoro ও yt-dlp দিয়ে এডিটর ছাড়াই প্রফেশনাল মোশন ভিডিও বানানোর ফ্রি বাংলা গাইড।"
+}
+]
 }
