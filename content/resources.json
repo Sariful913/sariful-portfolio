@@ -1,6 +1,16 @@
 {
   "resources": [
     {
+      "title": "এজেন্ট কানেক্ট করুন - Muse Connector গাইড",
+      "slug": "muse-connector-agent-connect-guide",
+      "kind": "free",
+      "tag": "Free Download",
+      "price": "",
+      "link": "",
+      "pdf_file": "/images/uploads/muse-connector-agent-connect-guide.pdf",
+      "description": "নিজের Muse Agent বন্ধু বা অন্য অ্যাকাউন্টের সঙ্গে কানেক্ট করার পুরো প্রসেস ধাপে ধাপে বাংলায় - ইনভাইট, শেয়ারিং নিয়ম, চেক-ইন বন্ধ করা আর সতর্কতাসহ ফ্রি পিডিএফ গাইড।"
+    },
+    {
       "title": "Muse AI এর ১০টি স্কিল - ফ্রি বাংলা গাইড",
       "slug": "muse-ai-10-skills-guide",
       "kind": "free",
@@ -227,8 +237,7 @@
       "link": "",
       "pdf_file": "/images/uploads/muse-ai-video-tools-guide.pdf",
       "description": "FFmpeg, Remotion, HyperFrames, Three.js, Whisper, Kokoro ও yt-dlp দিয়ে এডিটর ছাড়াই প্রফেশনাল মোশন ভিডিও বানানোর ফ্রি বাংলা গাইড।"
-}
-,
+    },
     {
       "title": "Muse AI দিয়ে ফেক অর্ডার যাচাই এজেন্ট - ফ্রি গাইড",
       "slug": "muse-ai-order-verify-agent-guide",
