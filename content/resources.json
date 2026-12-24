@@ -1,6 +1,16 @@
 {
   "resources": [
     {
+      "title": "100 Muse AI Skills - Free Guide",
+      "slug": "muse-100-skills-guide",
+      "kind": "free",
+      "tag": "Free Download",
+      "price": "",
+      "link": "",
+      "pdf_file": "/images/uploads/muse-100-skills-guide.pdf",
+      "description": "Muse AI এজেন্টের ১০০টি স্কিল এক জায়গায় - ব্যবসা, মার্কেটিং, ভিডিও, ডিজাইন, নিউজ আর প্রতিদিনের কাজ। কোনটা দিয়ে কী কাজ হয়, ক্যাটাগরি অনুযায়ী সাজানো ফ্রি পিডিএফ গাইড।"
+    },
+    {
       "title": "এজেন্ট কানেক্ট করুন - Muse Connector গাইড",
       "slug": "muse-connector-agent-connect-guide",
       "kind": "free",
